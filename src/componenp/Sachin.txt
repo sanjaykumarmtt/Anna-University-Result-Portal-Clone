@@ -1,0 +1,27 @@
+Name:Sachin R
+Dep:CSE
+Clg Name:UCE Arni
+
+Qustion:Code a program to reverse a string in python
+
+Answer:
+
+String="Sachin"
+my_text=String[::-1]
+print(my_text)
+
+Question:
+
+
+def getTarget(num,target):
+    num={}
+    for i,num in enumurate(nums):
+      sum=target-num
+      if [sum in num[sum],i] 
+    num[no]=i
+
+nums=[2,7,11,15]
+target=input()
+print(getTarget(nums,target))
+
+Result : C

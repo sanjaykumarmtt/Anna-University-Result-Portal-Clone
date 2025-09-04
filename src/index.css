@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.inputstyl{
+    @apply rounded-xl text-center hover:scale-110 duration-500
+}
+h1{
+    @apply text-center text-white font-bold text-2xl
+}
+.bocex{
+    @apply bg-green-400 p-16 mr-36 rounded-2xl flex flex-col gap-4 hover:scale-105 duration-500
+}
+ul li{
+    @apply hover:scale-110 duration-500
+}
+.textboxes{
+    @apply border-b focus:outline-none  border-gray-500 hover:scale-y-110 duration-200 
+}
+
+.resucol{
+    background-color: #b2e2e2;
+    /* background-color:aliceblue; */
+}
+.butoncol{
+    background-color: #3b8a8a;
+    /* background-color: #3b8a8a; */
+}
+.Titalco{
+    /* color: #4cc1c1; */
+    color: #4cc1c1;
+}
+
+label{
+    @apply font-bold
+}
+.inpucoll{
+    
+    display: inline-block;
+    /* overflow-y-auto */
+}
+
+.primary{
+    background-color: #4c4b4e;
+}
+.greencolo{
+    color:#69b469;
+}
+.brlin{
+    background-color: #37b3b3;
+    /* background-color:palevioletred; */
+}
+.inputboccol{
+    background-color: #4b4b4b;
+}
+.inputboc{
+    @apply ml-11 inputboccol rounded-md mt-4 h-52 w-72
+}
+.inputbox{
+    @apply h-5 w-32 mt-5 ml-3
+}
+.lab{
+    @apply mt-3 ml-3 text-white w-14
+
+}
+.butt{
+    @apply ml-56 mt-4
+}
+.loh{
+    @apply brlin p-1 rounded-md text-white hover:scale-110 duration-500
+}

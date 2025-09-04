@@ -1,0 +1,3 @@
+text=input("Enter the name:")
+my_text=text[::-1]
+print(my_text)
